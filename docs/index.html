@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رصد العراق — غرفة الأخبار العراقية المباشرة</title>
+<meta name="description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة لحظة بلحظة، وخريطة تفاعلية حية — حمّل الإصدار الأحدث لويندوز مجاناً.">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="canonical" href="https://haiderfaraj162-lgtm.github.io/rasad-iraq/">
+
+<!-- Open Graph / Telegram / WhatsApp / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_IQ">
+<meta property="og:site_name" content="رصد العراق">
+<meta property="og:url" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/">
+<meta property="og:title" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
+<meta property="og:description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة لحظة بلحظة، وخريطة تفاعلية حية — حمّل الإصدار الأحدث لويندوز مجاناً.">
+<meta property="og:image" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover.jpg">
+<meta property="og:image:secure_url" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
+
+<!-- Twitter / X Large Image Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
+<meta name="twitter:description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة لحظة بلحظة، وخريطة تفاعلية حية — حمّل الإصدار الأحدث لويندوز مجاناً.">
+<meta name="twitter:image" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover.jpg">
+<meta name="twitter:image:alt" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
+
+<style>
+@font-face{font-family:Thmanyah;font-weight:300;font-display:swap;src:url(thmanyah-light.otf) format('opentype')}
+@font-face{font-family:Thmanyah;font-weight:400;font-display:swap;src:url(thmanyah-regular.otf) format('opentype')}
+@font-face{font-family:Thmanyah;font-weight:600;font-display:swap;src:url(thmanyah-regular.otf) format('opentype')}
+@font-face{font-family:Thmanyah;font-weight:700;font-display:swap;src:url(thmanyah-regular.otf) format('opentype')}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#09090b;--card:#111116;--card2:#16161d;--border:#27272f;
+  --fg:#fafafa;--muted:#a1a1aa;--purple:#8b5cf6;--purple-soft:rgba(139,92,246,.16);
+  --red:#ef4444;--red-soft:rgba(239,68,68,.14);
+}
+body{
+  font-family:Thmanyah,'Segoe UI',Tahoma,sans-serif;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(124,58,237,.18), transparent 42%),
+    radial-gradient(circle at 82% 8%, rgba(220,38,38,.12), transparent 36%),
+    var(--bg);
+  color:var(--fg);min-height:100vh;line-height:1.7;
+}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg)}
+.brand img{width:44px;height:44px;border-radius:12px;box-shadow:0 8px 22px rgba(109,40,217,.38)}
+.brand strong{font-size:1.35rem;font-weight:700}
+.verBadge{
+  display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;
+  background:var(--red-soft);border:1px solid rgba(239,68,68,.38);color:#fecaca;font-size:.86rem;font-weight:600;
+}
+.verDot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red)}
+.hero{padding:44px 0 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.2;font-weight:700}
+.hero p{max-width:690px;font-size:clamp(1rem,2vw,1.18rem);color:#d4d4dc}
+.ctaRow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 26px;border-radius:12px;font-family:inherit;font-size:1.02rem;font-weight:600;
+  text-decoration:none;transition:transform .15s ease,background-color .15s ease,border-color .15s ease;
+}
+.btn:hover{transform:translateY(-1px)}
+.btnPrimary{
+  background:linear-gradient(135deg,#7c3aed,#6d28d9);color:#fff;
+  box-shadow:0 12px 30px rgba(124,58,237,.35);border:1px solid rgba(196,181,253,.35);
+}
+.btnPrimary:hover{background:linear-gradient(135deg,#8b5cf6,#7c3aed)}
+.btnSecondary{background:var(--card2);color:var(--fg);border:1px solid var(--border)}
+.btnSecondary:hover{background:#20202a;border-color:#3f3f4e}
+.btnMeta{font-size:.82rem;opacity:.85;font-weight:400}
+.metaLine{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.coverCard{
+  margin:22px auto 0;max-width:920px;border-radius:20px;overflow:hidden;
+  border:1px solid var(--border);box-shadow:0 24px 64px rgba(0,0,0,.55);background:#09090d;
+}
+.coverCard img{display:block;width:100%;height:auto}
+.sectionTitle{margin:46px 0 18px;font-size:1.38rem;font-weight:700;display:flex;align-items:center;gap:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:14px}
+.feat{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;
+}
+.feat h3{font-size:1.04rem;margin-bottom:6px;color:#fff}
+.feat p{font-size:.92rem;color:var(--muted)}
+.notesBox{
+  background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px 24px;
+}
+.notesList{list-style:none;display:flex;flex-direction:column;gap:8px;color:#d4d4dc;font-size:.96rem}
+.notesList li{padding-right:16px;position:relative}
+.notesList li::before{content:'•';position:absolute;right:0;color:#a78bfa;font-weight:700}
+footer{
+  margin-top:52px;padding-top:22px;border-top:1px solid var(--border);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  color:var(--muted);font-size:.88rem;
+}
+footer a{color:#c4b5fd;text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">
+      <img src="logo.png" alt="شعار رصد العراق">
+      <strong>رصد العراق</strong>
+    </a>
+    <span class="verBadge"><span class="verDot"></span><span id="verText">الإصدار v2.4.0</span></span>
+  </header>
+
+  <section class="hero">
+    <h1>غرفة الأخبار العراقية المباشرة على جهازك</h1>
+    <p>تابع 6 قنوات إخبارية ببث مباشر متزامن، وموجز أخبار العراق العاجلة لحظة بلحظة من أبرز المصادر، مع خريطة تفاعلية تنبّهك فورياً بالمحافظات التي تشهد أحداثاً عاجلة.</p>
+    <div class="ctaRow">
+      <a id="setupBtn" class="btn btnPrimary" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.4.0/Rasad-Iraq-Setup-2.4.0.exe">
+        <span>تحميل رصد العراق لويندوز</span>
+        <span id="setupSize" class="btnMeta" dir="ltr">(98.4 MB)</span>
+      </a>
+      <a id="portableBtn" class="btn btnSecondary" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.4.0/Rasad-Iraq-Portable-2.4.0.zip">
+        <span>النسخة المحمولة (ZIP)</span>
+        <span id="portableSize" class="btnMeta" dir="ltr">(128.5 MB)</span>
+      </a>
+    </div>
+    <div class="metaLine">
+      <span>نظام التشغيل: Windows 10 / 11 (64-bit)</span>
+      <span>•</span>
+      <span>مجاني بالكامل مع تحديث تلقائي</span>
+      <span>•</span>
+      <a id="ghReleaseLink" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/latest" style="color:#c4b5fd;text-decoration:none">صفحة الإصدار على GitHub</a>
+    </div>
+    <div class="coverCard">
+      <img src="cover.jpg" alt="رصد العراق — غرفة الأخبار العراقية المباشرة" width="1200" height="630">
+    </div>
+  </section>
+
+  <h2 class="sectionTitle">أبرز المزايا</h2>
+  <div class="grid">
+    <div class="feat">
+      <h3>6 قنوات إخبارية مباشرة</h3>
+      <p>مشاهدة متزامنة مع تبديل القنوات بالسحب والإفلات، أوضاع العرض الرئيسية والشبكة، ونافذة عائمة دائماً في المقدمة (PiP).</p>
+    </div>
+    <div class="feat">
+      <h3>أخبار عاجلة وخريطة تفاعلية</h3>
+      <p>تمييز الأخبار الحديثة باللون الأحمر لمدة 10 دقائق مع نبض دائري فوري على المحافظة المعنية في خريطة العراق.</p>
+    </div>
+    <div class="feat">
+      <h3>دعم الشاشات المتعددة</h3>
+      <p>فصل لوحة الموجز والخريطة على شاشة ثانية مستقلة مع مزامنة فورية ودون استهلاك إضافي للبث.</p>
+    </div>
+    <div class="feat">
+      <h3>مشاركة الخبر كبطاقة أنيقة</h3>
+      <p>تصدير أي خبر كبطاقة صورة جاهزة للنشر بخط «ثمانية» وباركود QR، أو نسخه كنص منسّق بضغطة زر.</p>
+    </div>
+    <div class="feat">
+      <h3>تخصيص كامل للعرض والتوقيت</h3>
+      <p>الوضع الداكن والفاتح، التوقيت بنظام 12 أو 24 ساعة، والتقويم الميلادي أو الهجري، مع مصادر عراقية وإقليمية متعددة.</p>
+    </div>
+    <div class="feat">
+      <h3>تحديث تلقائي سلس</h3>
+      <p>يصلك كل إصدار جديد مباشرة داخل التطبيق مع التحقق الأمني ببصمة SHA-256 دون الحاجة لإعادة التنصيب.</p>
+    </div>
+  </div>
+
+  <h2 class="sectionTitle">ما الجديد في آخر إصدار</h2>
+  <div class="notesBox">
+    <ul id="notesList" class="notesList">
+      <li>إضافة مصدر الشرقية TV (فيسبوك) — جلب نصوص منشورات الصور فقط.</li>
+      <li>دعم الشاشات المتعددة (Multi-Monitor) لفصل الموجز والخريطة.</li>
+      <li>إضافة نافذة عائمة دائماً فوق البرامج (PiP) لمتابعة أي قناة.</li>
+      <li>مشاركة الخبر كبطاقة صورة حمراء داكنة مع رابط مختصر وباركود QR أو كنص.</li>
+      <li>تبسيط شريط القنوات ونقل إعادة تحميل جميع القنوات إلى الإعدادات وتحسين الشريط السفلي.</li>
+      <li>بناء ملف التنصيب عبر Inno Setup 7 الرسمي بواجهة داكنة حديثة خالية من الإنذارات الكاذبة.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <span>رصد العراق © جميع الحقوق محفوظة للمصادر الإخبارية في أخبارها.</span>
+    <span>للتواصل والدعم: <a href="mailto:haiderfaraj162@gmail.com" dir="ltr">haiderfaraj162@gmail.com</a></span>
+  </footer>
+</div>
+
+<script>
+(async () => {
+  try {
+    const res = await fetch('https://api.github.com/repos/haiderfaraj162-lgtm/rasad-iraq/releases/latest', {
+      headers: { Accept: 'application/vnd.github+json' }
+    });
+    if (!res.ok) return;
+    const rel = await res.json();
+    if (rel.tag_name) document.getElementById('verText').textContent = 'الإصدار ' + rel.tag_name;
+    if (rel.html_url) document.getElementById('ghReleaseLink').href = rel.html_url;
+    const assets = Array.isArray(rel.assets) ? rel.assets : [];
+    const exe = assets.find(a => /\.exe$/i.test(a.name) && !/uninstall/i.test(a.name));
+    const zip = assets.find(a => /\.zip$/i.test(a.name));
+    if (exe) {
+      document.getElementById('setupBtn').href = exe.browser_download_url;
+      document.getElementById('setupSize').textContent = '(' + (exe.size / 1048576).toFixed(1) + ' MB)';
+    }
+    if (zip) {
+      document.getElementById('portableBtn').href = zip.browser_download_url;
+      document.getElementById('portableSize').textContent = '(' + (zip.size / 1048576).toFixed(1) + ' MB)';
+    }
+    const manifestAsset = assets.find(a => a.name === 'update.json');
+    if (manifestAsset) {
+      try {
+        const m = await fetch(manifestAsset.browser_download_url).then(r => r.json());
+        if (m && typeof m.notes === 'string' && m.notes.trim()) {
+          const ul = document.getElementById('notesList');
+          ul.replaceChildren();
+          for (const line of m.notes.split(/\r?\n/).map(s => s.replace(/^[•\-*]\s*/, '').trim()).filter(Boolean)) {
+            const li = document.createElement('li');
+            li.textContent = line;
+            ul.appendChild(li);
+          }
+        }
+      } catch {}
+    }
+  } catch {}
+})();
+</script>
+</body>
+</html>
