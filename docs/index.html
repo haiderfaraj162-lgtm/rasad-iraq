@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>رصد العراق — غرفة الأخبار العراقية المباشرة</title>
-<meta name="description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة لحظة بلحظة، وخريطة تفاعلية حية — حمّل الإصدار الأحدث لويندوز مجاناً.">
+<title>رصد العراق — غرفة الأخبار المباشرة (العراق وخريطة إيران وتغطية الحرب)</title>
+<meta name="description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة (19 محافظة)، خريطة إيران التفصيلية (31 مدينة)، وتغطية أخبار الحرب بين إيران وإسرائيل وأمريكا من 14 مصدراً — حمّل الإصدار v2.5.0 لويندوز مجاناً.">
 <meta name="theme-color" content="#09090b">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="canonical" href="https://haiderfaraj162-lgtm.github.io/rasad-iraq/">
@@ -14,21 +14,21 @@
 <meta property="og:locale" content="ar_IQ">
 <meta property="og:site_name" content="رصد العراق">
 <meta property="og:url" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/">
-<meta property="og:title" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
-<meta property="og:description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة لحظة بلحظة، وخريطة تفاعلية حية — حمّل الإصدار الأحدث لويندوز مجاناً.">
+<meta property="og:title" content="رصد العراق v2.5.0 — غرفة الأخبار المباشرة وخريطتا العراق وإيران">
+<meta property="og:description" content="6 قنوات مباشرة، خريطة العراق (19 محافظة) وخريطة إيران التفصيلية (31 مدينة) بنبض عاجل، وتغطية فورية لأخبار الحرب (إيران · إسرائيل · أمريكا) من 14 مصدراً — مجاناً لويندوز.">
 <meta property="og:image" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover.jpg">
 <meta property="og:image:secure_url" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
+<meta property="og:image:alt" content="رصد العراق — غرفة الأخبار المباشرة">
 
 <!-- Twitter / X Large Image Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
-<meta name="twitter:description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة لحظة بلحظة، وخريطة تفاعلية حية — حمّل الإصدار الأحدث لويندوز مجاناً.">
+<meta name="twitter:title" content="رصد العراق v2.5.0 — غرفة الأخبار المباشرة وخريطتا العراق وإيران">
+<meta name="twitter:description" content="6 قنوات مباشرة، خريطة العراق (19 محافظة) وخريطة إيران التفصيلية (31 مدينة) بنبض عاجل، وتغطية فورية لأخبار الحرب (إيران · إسرائيل · أمريكا) من 14 مصدراً.">
 <meta name="twitter:image" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover.jpg">
-<meta name="twitter:image:alt" content="رصد العراق — غرفة الأخبار العراقية المباشرة">
+<meta name="twitter:image:alt" content="رصد العراق — غرفة الأخبار المباشرة">
 
 <style>
 @font-face{font-family:Thmanyah;font-weight:300;font-display:swap;src:url(thmanyah-light.otf) format('opentype')}
@@ -40,6 +40,7 @@
   --bg:#09090b;--card:#111116;--card2:#16161d;--border:#27272f;
   --fg:#fafafa;--muted:#a1a1aa;--purple:#8b5cf6;--purple-soft:rgba(139,92,246,.16);
   --red:#ef4444;--red-soft:rgba(239,68,68,.14);
+  --amber:#f59e0b;--amber-soft:rgba(245,158,11,.10);--amber-border:rgba(245,158,11,.42);
 }
 body{
   font-family:Thmanyah,'Segoe UI',Tahoma,sans-serif;
@@ -47,21 +48,48 @@ body{
     radial-gradient(circle at 20% 0%, rgba(124,58,237,.18), transparent 42%),
     radial-gradient(circle at 82% 8%, rgba(220,38,38,.12), transparent 36%),
     var(--bg);
-  color:var(--fg);min-height:100vh;line-height:1.7;
+  color:var(--fg);min-height:100vh;line-height:1.72;
 }
-.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 64px}
-header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+.wrap{max-width:1040px;margin:0 auto;padding:26px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--border)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg)}
 .brand img{width:44px;height:44px;border-radius:12px;box-shadow:0 8px 22px rgba(109,40,217,.38)}
 .brand strong{font-size:1.35rem;font-weight:700}
 .verBadge{
   display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;
-  background:var(--red-soft);border:1px solid rgba(239,68,68,.38);color:#fecaca;font-size:.86rem;font-weight:600;
+  background:var(--red-soft);border:1px solid rgba(239,68,68,.42);color:#fecaca;font-size:.86rem;font-weight:600;
 }
 .verDot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red)}
-.hero{padding:44px 0 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
-.hero h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.2;font-weight:700}
-.hero p{max-width:690px;font-size:clamp(1rem,2vw,1.18rem);color:#d4d4dc}
+
+/* Prominent Disclaimer Banner */
+.disclaimerCard{
+  margin-top:20px;padding:18px 22px;border-radius:16px;
+  background:linear-gradient(135deg, rgba(245,158,11,.11), rgba(220,38,38,.07));
+  border:1.5px solid var(--amber-border);
+  box-shadow:0 12px 32px rgba(0,0,0,.32);
+  display:flex;align-items:flex-start;gap:14px;
+}
+.disclaimerIcon{
+  width:40px;height:40px;border-radius:11px;flex:none;
+  background:rgba(245,158,11,.18);border:1px solid rgba(245,158,11,.45);
+  color:#fcd34d;display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.disclaimerIcon svg{width:22px;height:22px}
+.disclaimerBody h2{font-size:1.05rem;font-weight:700;color:#fde68a;margin-bottom:5px;display:flex;align-items:center;gap:8px}
+.disclaimerBody p{font-size:.94rem;color:#f4f4f6;line-height:1.78}
+.disclaimerBody strong{color:#fef3c7}
+
+.hero{padding:36px 0 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
+.hero h1{font-size:clamp(2rem,4.8vw,3.15rem);line-height:1.22;font-weight:700}
+.hero p{max-width:740px;font-size:clamp(1rem,1.9vw,1.15rem);color:#d4d4dc}
+.pillsRow{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:2px}
+.scopePill{
+  display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:999px;
+  background:var(--card2);border:1px solid var(--border);color:#e4e4ec;font-size:.86rem;font-weight:600;
+}
+.scopePill i{width:7px;height:7px;border-radius:50%;background:var(--purple);display:inline-block}
+.scopePill.hot{background:rgba(220,38,38,.12);border-color:rgba(239,68,68,.38);color:#fecaca}
+.scopePill.hot i{background:var(--red)}
 .ctaRow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
@@ -77,32 +105,48 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .btnSecondary{background:var(--card2);color:var(--fg);border:1px solid var(--border)}
 .btnSecondary:hover{background:#20202a;border-color:#3f3f4e}
 .btnMeta{font-size:.82rem;opacity:.85;font-weight:400}
-.metaLine{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.metaLine{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 .coverCard{
-  margin:22px auto 0;max-width:920px;border-radius:20px;overflow:hidden;
+  margin:18px auto 0;max-width:920px;border-radius:20px;overflow:hidden;
   border:1px solid var(--border);box-shadow:0 24px 64px rgba(0,0,0,.55);background:#09090d;
 }
 .coverCard img{display:block;width:100%;height:auto}
-.sectionTitle{margin:46px 0 18px;font-size:1.38rem;font-weight:700;display:flex;align-items:center;gap:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:14px}
+.sectionTitle{margin:44px 0 16px;font-size:1.36rem;font-weight:700;display:flex;align-items:center;gap:10px}
+.newBadge{
+  font-size:.76rem;padding:2px 10px;border-radius:999px;
+  background:var(--red-soft);border:1px solid rgba(239,68,68,.42);color:#fecaca;font-weight:600;
+}
+.notesBox{
+  background:linear-gradient(180deg, rgba(139,92,246,.07), var(--card));
+  border:1px solid rgba(139,92,246,.32);border-radius:16px;padding:22px 24px;
+}
+.notesList{list-style:none;display:flex;flex-direction:column;gap:10px;color:#e4e4ec;font-size:.96rem}
+.notesList li{padding-right:18px;position:relative}
+.notesList li::before{content:'•';position:absolute;right:0;color:#a78bfa;font-weight:700;font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
 .feat{
   background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;
 }
+.feat.highlight{border-color:rgba(239,68,68,.35);background:linear-gradient(180deg, rgba(220,38,38,.07), var(--card))}
 .feat h3{font-size:1.04rem;margin-bottom:6px;color:#fff}
 .feat p{font-size:.92rem;color:var(--muted)}
-.notesBox{
-  background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px 24px;
+.legalFooterBox{
+  margin-top:42px;padding:16px 20px;border-radius:12px;
+  background:var(--card);border:1px solid var(--border);
+  color:#d4d4dc;font-size:.88rem;line-height:1.75;
 }
-.notesList{list-style:none;display:flex;flex-direction:column;gap:8px;color:#d4d4dc;font-size:.96rem}
-.notesList li{padding-right:16px;position:relative}
-.notesList li::before{content:'•';position:absolute;right:0;color:#a78bfa;font-weight:700}
+.legalFooterBox strong{color:#fde68a}
 footer{
-  margin-top:52px;padding-top:22px;border-top:1px solid var(--border);
+  margin-top:26px;padding-top:20px;border-top:1px solid var(--border);
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
   color:var(--muted);font-size:.88rem;
 }
 footer a{color:#c4b5fd;text-decoration:none}
 footer a:hover{text-decoration:underline}
+@media(max-width:640px){
+  .disclaimerCard{flex-direction:column;gap:10px;padding:15px 16px}
+  .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -115,9 +159,33 @@ footer a:hover{text-decoration:underline}
     <span class="verBadge"><span class="verDot"></span><span id="verText">الإصدار v2.5.0</span></span>
   </header>
 
+  <section class="disclaimerCard" role="note" aria-label="إخلاء مسؤولية مهم">
+    <div class="disclaimerIcon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <line x1="12" y1="8" x2="12" y2="12"/>
+        <line x1="12" y1="16" x2="12.01" y2="16"/>
+      </svg>
+    </div>
+    <div class="disclaimerBody">
+      <h2>إخلاء مسؤولية مهم</h2>
+      <p>
+        إن تطبيق وموقع <strong>«رصد العراق»</strong> هما مجرد منصة تقنية لتجميع وعرض البث المباشر والأخبار العاجلة من مصادرها العلنية فقط.
+        <strong>جميع القنوات التلفزيونية والأخبار والتقارير والآراء المعروضة تمثّل أصحابها ومصادرها الأصلية حصراً</strong>،
+        ولا تعبّر بأي شكل عن رأي أو توجّه التطبيق أو مطوّره، كما لا يتحمّل التطبيق أي مسؤولية قانونية أو تحريرية عن محتواها، وتعود كافة حقوق البث والنشر لمالكيها الأصليين.
+      </p>
+    </div>
+  </section>
+
   <section class="hero">
-    <h1>غرفة الأخبار العراقية المباشرة على جهازك</h1>
-    <p>تابع 6 قنوات إخبارية ببث مباشر متزامن، وموجز أخبار العراق العاجلة لحظة بلحظة من أبرز المصادر، مع خريطة تفاعلية تنبّهك فورياً بالمحافظات التي تشهد أحداثاً عاجلة.</p>
+    <h1>غرفة الأخبار المباشرة — العراق والإقليم لحظة بلحظة</h1>
+    <p>تابع 6 قنوات إخبارية ببث مباشر متزامن، وموجزاً عاجلاً من 14 مصدراً يغطي <strong>العراق (19 محافظة)</strong> و<strong>إيران (31 محافظة ومدينة)</strong> وتطورات الحرب بين <strong>إيران وإسرائيل وأمريكا</strong> مع خرائط تفاعلية تنبض فورياً عند كل خبر عاجل.</p>
+    <div class="pillsRow">
+      <span class="scopePill"><i></i>العراق · 19 محافظة</span>
+      <span class="scopePill hot"><i></i>إيران · 31 محافظة ومدينة</span>
+      <span class="scopePill hot"><i></i>أخبار الحرب: إيران · إسرائيل · أمريكا</span>
+      <span class="scopePill"><i></i>14 مصدراً عاجلاً + 6 قنوات مباشرة</span>
+    </div>
     <div class="ctaRow">
       <a id="setupBtn" class="btn btnPrimary" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.5.0/Rasad-Iraq-Setup-2.5.0.exe">
         <span>تحميل رصد العراق لويندوز</span>
@@ -140,49 +208,53 @@ footer a:hover{text-decoration:underline}
     </div>
   </section>
 
-  <h2 class="sectionTitle">أبرز المزايا</h2>
-  <div class="grid">
-    <div class="feat">
-      <h3>6 قنوات إخبارية مباشرة</h3>
-      <p>مشاهدة متزامنة مع تبديل القنوات بالسحب والإفلات، أوضاع العرض الرئيسية والشبكة، ونافذة عائمة دائماً في المقدمة (PiP).</p>
-    </div>
-    <div class="feat">
-      <h3>أخبار عاجلة وخريطة تفاعلية</h3>
-      <p>تمييز الأخبار الحديثة باللون الأحمر لمدة 10 دقائق مع نبض دائري فوري على المحافظة المعنية في خريطة العراق.</p>
-    </div>
-    <div class="feat">
-      <h3>دعم الشاشات المتعددة</h3>
-      <p>فصل لوحة الموجز والخريطة على شاشة ثانية مستقلة مع مزامنة فورية ودون استهلاك إضافي للبث.</p>
-    </div>
-    <div class="feat">
-      <h3>مشاركة الخبر كبطاقة أنيقة</h3>
-      <p>تصدير أي خبر كبطاقة صورة جاهزة للنشر بخط «ثمانية» وباركود QR، أو نسخه كنص منسّق بضغطة زر.</p>
-    </div>
-    <div class="feat">
-      <h3>تخصيص كامل للعرض والتوقيت</h3>
-      <p>الوضع الداكن والفاتح، التوقيت بنظام 12 أو 24 ساعة، والتقويم الميلادي أو الهجري، مع مصادر عراقية وإقليمية متعددة.</p>
-    </div>
-    <div class="feat">
-      <h3>تحديث تلقائي سلس</h3>
-      <p>يصلك كل إصدار جديد مباشرة داخل التطبيق مع التحقق الأمني ببصمة SHA-256 دون الحاجة لإعادة التنصيب.</p>
-    </div>
-  </div>
-
-  <h2 class="sectionTitle">ما الجديد في آخر إصدار</h2>
+  <h2 class="sectionTitle">ما الجديد في التحديث الأخير <span class="newBadge" id="newVerBadge">v2.5.0 · جديد</span></h2>
   <div class="notesBox">
     <ul id="notesList" class="notesList">
-      <li>إضافة مصدر الشرقية TV (فيسبوك) — جلب نصوص منشورات الصور فقط.</li>
-      <li>دعم الشاشات المتعددة (Multi-Monitor) لفصل الموجز والخريطة.</li>
-      <li>إضافة نافذة عائمة دائماً فوق البرامج (PiP) لمتابعة أي قناة.</li>
-      <li>مشاركة الخبر كبطاقة صورة حمراء داكنة مع رابط مختصر وباركود QR أو كنص.</li>
-      <li>تبسيط شريط القنوات ونقل إعادة تحميل جميع القنوات إلى الإعدادات وتحسين الشريط السفلي.</li>
-      <li>بناء ملف التنصيب عبر Inno Setup 7 الرسمي بواجهة داكنة حديثة خالية من الإنذارات الكاذبة.</li>
+      <li>إضافة خريطة إيران التفصيلية (31 محافظة ومدينة: طهران، أصفهان/نطنز، بندر عباس/قشم/هرمز، بوشهر، قم/فوردو، شيراز، الأهواز، مشهد، تبريز، كرمانشاه وغيرها) بتبديل فوري مع خريطة العراق، بحيث تنبض كل مدينة باللون الأحمر و4 حلقات رادار عند ورود خبر عاجل يخصها.</li>
+      <li>إضافة تغطية إيران وإسرائيل وأمريكا بفلترة دقيقة مخصّصة لأخبار الحرب والضربات والتصعيد العسكري بينهم فقط (مع استبعاد الأخبار الجانبية وغير العسكرية).</li>
+      <li>فتح التغطية الإقليمية لأخبار الحرب في «الجزيرة» وإضافة 3 مصادر عاجلة جديدة: الحدث، العربية، وسكاي نيوز عربية ليصبح المجموع 14 مصدراً عاملاً.</li>
+      <li>إضافة تنويه واضح في مقدمة البرنامج يؤكد أن الأخبار والقنوات تمثّل أصحابها فقط ودور التطبيق للتجميع والعرض فقط.</li>
+      <li>دعم نافذة عائمة فوق جميع البرامج (PiP)، الشاشات المتعددة (Multi-Monitor)، ومشاركة الخبر كبطاقة صورة حمراء داكنة بباركود QR أو كنص.</li>
     </ul>
   </div>
 
+  <h2 class="sectionTitle">أبرز مزايا التطبيق</h2>
+  <div class="grid">
+    <div class="feat highlight">
+      <h3>خريطتان تفاعليتان: العراق وإيران</h3>
+      <p>تبديل فوري بين خريطة العراق (19 محافظة وحدود الأقضية) وخريطة إيران (31 محافظة ومدينة)؛ تضيء كل مدينة باللون القرمزي وتنبض منها 4 حلقات رادار خلال آخر 10 دقائق من أي خبر عاجل.</p>
+    </div>
+    <div class="feat highlight">
+      <h3>تغطية أخبار الحرب فقط (إيران · إسرائيل · أمريكا)</h3>
+      <p>فلتر ذكي يلتقط أخبار الحرب والغارات والصواريخ والانفجارات والتأهب العسكري بين إيران وإسرائيل وأمريكا مع وسم وفلاتر سريعة لكل دولة ومدينة.</p>
+    </div>
+    <div class="feat">
+      <h3>14 مصدراً إخبارياً عراقياً وإقليمياً</h3>
+      <p>الحدث، العربية، سكاي نيوز عربية، الجزيرة، شفق نيوز (مع زر قراءة المزيد)، الشرقية TV (نصوص صور فيسبوك فقط)، واع، صابرين نيوز، شبكة 964، والمزيد.</p>
+    </div>
+    <div class="feat">
+      <h3>6 قنوات بث حي + PiP وشاشات متعددة</h3>
+      <p>مشاهدة متزامنة للقنوات الست مع السحب والإفلات، نافذة عائمة دائماً في المقدمة (PiP)، وفصل الموجز والخريطة على شاشة ثانية مستقلة.</p>
+    </div>
+    <div class="feat">
+      <h3>مشاركة الخبر كبطاقة صورة أو نص</h3>
+      <p>تصدير أي خبر كبطاقة صورة أنيقة بخلفية حمراء داكنة وخط «ثمانية» وباركود QR للتحميل، أو نسخه كنص جاهز للنشر.</p>
+    </div>
+    <div class="feat">
+      <h3>مظهر مخصّص وتحديث تلقائي آمن</h3>
+      <p>الوضع الداكن والفاتح، التوقيت 12/24 ساعة، التقويم الميلادي والهجري، وملف تنصيب رسمي عبر Inno Setup 7 مع تحديث تلقائي متحقق ببصمة SHA-256.</p>
+    </div>
+  </div>
+
+  <div class="legalFooterBox">
+    <strong>تأكيد إخلاء المسؤولية وحقوق الملكية:</strong>
+    يعمل تطبيق «رصد العراق» كأداة تجميع وعرض فقط للمحتوى الإخباري والبث المباشر المتاح علناً من مصادره الأصلية، ولا يقوم بإنتاج أو تعديل أو تبنّي أي خبر أو محتوى تلفزيوني. جميع الشعارات والأسماء والمواد الإخبارية وبث القنوات هي ملك لأصحابها ومصادرها الرسمية وحدهم.
+  </div>
+
   <footer>
-    <span>رصد العراق © جميع الحقوق محفوظة للمصادر الإخبارية في أخبارها.</span>
-    <span>للتواصل والدعم: <a href="mailto:haiderfaraj162@gmail.com" dir="ltr">haiderfaraj162@gmail.com</a></span>
+    <span>رصد العراق © منصة تجميع ومتابعة إخبارية — الحقوق محفوظة لأصحاب المصادر والقنوات.</span>
+    <span>للتواصل والدعم أو ملاحظات الحقوق: <a href="mailto:haiderfaraj162@gmail.com" dir="ltr">haiderfaraj162@gmail.com</a></span>
   </footer>
 </div>
 
@@ -194,7 +266,11 @@ footer a:hover{text-decoration:underline}
     });
     if (!res.ok) return;
     const rel = await res.json();
-    if (rel.tag_name) document.getElementById('verText').textContent = 'الإصدار ' + rel.tag_name;
+    if (rel.tag_name) {
+      document.getElementById('verText').textContent = 'الإصدار ' + rel.tag_name;
+      const nb = document.getElementById('newVerBadge');
+      if (nb) nb.textContent = rel.tag_name + ' · أحدث إصدار';
+    }
     if (rel.html_url) document.getElementById('ghReleaseLink').href = rel.html_url;
     const assets = Array.isArray(rel.assets) ? rel.assets : [];
     const exe = assets.find(a => /\.exe$/i.test(a.name) && !/uninstall/i.test(a.name));
