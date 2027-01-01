@@ -21,33 +21,5 @@
     "appId": "",
     "enabled": false
   },
-  "ads": [
-    {
-      "id": "news-ad-0101225709",
-      "active": true,
-      "slots": ["newsPost", "railBanner"],
-      "platforms": ["all"],
-      "weight": 3,
-      "badge": "إعلان",
-      "sourceName": "",
-      "title": "",
-      "body": "",
-      "cta": "",
-      "url": "",
-      "image": "https://raw.githubusercontent.com/haiderfaraj162-lgtm/rasad-iraq/168183a7b780286a563fda25901364e12d9186aa/docs/ad-images/news-ad-0101225709-1798844229.jpg",
-      "accent": "amber",
-      "isHouse": false,
-      "startAt": "2027-01-01T22:57:10Z",
-      "expiresAt": "2027-01-08T22:57:10Z",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-08",
-      "durationDays": 7,
-      "durationHours": 0,
-      "timesPerDay": 3,
-      "stayMinutes": 0,
-      "staySeconds": 15,
-      "impressionUrl": "",
-      "clickUrl": ""
-    }
-  ]
+  "ads": []
 }
