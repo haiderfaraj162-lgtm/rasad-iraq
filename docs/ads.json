@@ -21,33 +21,5 @@
     "appId": "",
     "enabled": false
   },
-  "ads": [
-    {
-      "id": "news-ad-0101150947",
-      "active": true,
-      "slots": ["newsPost", "railBanner"],
-      "platforms": ["all"],
-      "weight": 3,
-      "badge": "إعلان",
-      "sourceName": "تجريبيب",
-      "title": "هذا الاعلان تجريبي",
-      "body": "التجريبي الثالثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثثث",
-      "cta": "",
-      "url": "",
-      "image": "https://raw.githubusercontent.com/haiderfaraj162-lgtm/rasad-iraq/215458d41696c60fbb51cc3bf319890e14de614e/docs/ad-images/news-ad-0101150947-1798816187.jpg",
-      "accent": "amber",
-      "isHouse": false,
-      "startAt": "2027-01-01T15:09:49Z",
-      "expiresAt": "2027-01-08T15:09:49Z",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-08",
-      "durationDays": 7,
-      "durationHours": 0,
-      "timesPerDay": 8,
-      "stayMinutes": 0,
-      "staySeconds": 10,
-      "impressionUrl": "",
-      "clickUrl": ""
-    }
-  ]
+  "ads": []
 }
