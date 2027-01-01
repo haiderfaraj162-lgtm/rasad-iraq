@@ -19,25 +19,5 @@
     "appId": "",
     "enabled": false
   },
-  "ads": [
-    {
-      "id": "house-advertise-main",
-      "active": true,
-      "slots": ["feed", "railBanner"],
-      "platforms": ["all"],
-      "weight": 1,
-      "badge": "أعلن معنا",
-      "title": "أعلن لنشاطك أو قناتك داخل «رصد العراق»",
-      "body": "مساحة إعلانية مميّزة تصل لمتابعي الأخبار العاجلة والبث المباشر على ويندوز وأندرويد لحظة بلحظة.",
-      "cta": "تواصل للإعلان",
-      "url": "mailto:haiderfaraj162@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%B1%D8%B5%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "image": "",
-      "accent": "amber",
-      "isHouse": true,
-      "startDate": "",
-      "endDate": "",
-      "impressionUrl": "",
-      "clickUrl": ""
-    }
-  ]
+  "ads": []
 }
