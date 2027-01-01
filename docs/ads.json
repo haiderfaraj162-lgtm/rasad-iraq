@@ -1,23 +1,27 @@
 {
-  "version": 1,
-  "enabled": true,
-  "refreshMinutes": 10,
-  "feedFirstAfter": 3,
-  "feedRepeatEvery": 7,
-  "railRotateSeconds": 22,
-  "spotlightCooldownHours": 6,
-  "spotlightDelaySeconds": 18,
-  "spotlightSkipSeconds": 3,
-  "contactUrl": "mailto:haiderfaraj162@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%B1%D8%B5%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-  "shareSponsor": {
-    "enabled": false,
-    "label": "",
-    "url": ""
-  },
-  "androidNetwork": {
-    "provider": "startio",
-    "appId": "",
-    "enabled": false
-  },
-  "ads": []
+    "version":  1,
+    "enabled":  true,
+    "showHouseAd":  false,
+    "refreshSeconds":  10,
+    "refreshMinutes":  10,
+    "feedFirstAfter":  3,
+    "feedRepeatEvery":  7,
+    "railRotateSeconds":  22,
+    "spotlightCooldownHours":  6,
+    "spotlightDelaySeconds":  18,
+    "spotlightSkipSeconds":  3,
+    "contactUrl":  "mailto:haiderfaraj162@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%B1%D8%B5%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+    "shareSponsor":  {
+                         "enabled":  false,
+                         "label":  "",
+                         "url":  ""
+                     },
+    "androidNetwork":  {
+                           "provider":  "startio",
+                           "appId":  "",
+                           "enabled":  false
+                       },
+    "ads":  [
+
+            ]
 }
