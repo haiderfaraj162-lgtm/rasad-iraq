@@ -21,19 +21,5 @@
     "appId": "",
     "enabled": false
   },
-  "ads": [
-    {
-      "id": "e2e-live-probe",
-      "active": true,
-      "slots": [
-        "newsPost"
-      ],
-      "platforms": [
-        "all"
-      ],
-      "title": "Live Test",
-      "staySeconds": 30,
-      "startAt": "2027-01-01T15:14:34.807Z"
-    }
-  ]
+  "ads": []
 }
