@@ -1,7 +1,7 @@
 {
   "version": 1,
   "enabled": true,
-  "showHouseAd": true,
+  "showHouseAd": false,
   "refreshSeconds": 10,
   "refreshMinutes": 10,
   "feedFirstAfter": 3,
