@@ -21,5 +21,33 @@
     "appId": "",
     "enabled": false
   },
-  "ads": []
+  "ads": [
+    {
+      "id": "news-ad-0102091848",
+      "active": true,
+      "slots": ["newsPost", "railBanner"],
+      "platforms": ["all"],
+      "weight": 3,
+      "badge": "إعلان",
+      "sourceName": "",
+      "title": "يرجى الانضمام الى قناة التلجرام الخاصة بالتطبيق",
+      "body": "",
+      "cta": "التفاصيل",
+      "url": "https://t.me/rasad_iraq",
+      "image": "",
+      "accent": "amber",
+      "isHouse": false,
+      "startAt": "2027-01-02T09:18:48Z",
+      "expiresAt": "2027-01-09T09:18:48Z",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-09",
+      "durationDays": 7,
+      "durationHours": 0,
+      "timesPerDay": 3,
+      "stayMinutes": 1,
+      "staySeconds": 60,
+      "impressionUrl": "",
+      "clickUrl": ""
+    }
+  ]
 }
