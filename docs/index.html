@@ -155,6 +155,81 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .btnSub:hover{background:#22222d;border-color:#3f3f4e}
 .btnMeta{font-size:.77rem;opacity:.88;font-weight:400}
 .dlHint{font-size:.77rem;color:var(--muted);line-height:1.55;margin-top:auto}
+.dlCodeStrip{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 11px;border-radius:10px;
+  background:rgba(249,115,22,.14);border:1px solid rgba(249,115,22,.46);
+}
+.dlCodeMeta{display:flex;flex-direction:column;gap:1px}
+.dlCodeMeta small{font-size:.7rem;color:#fdba74;font-weight:600}
+.dlCodeMeta strong{font-size:1.12rem;letter-spacing:.12em;color:#fff;font-variant-numeric:tabular-nums}
+.dlCodeCopy{
+  cursor:pointer;border:none;border-radius:8px;padding:6px 10px;
+  background:linear-gradient(135deg,#ea580c,#f97316);color:#fff;
+  font-family:inherit;font-size:.76rem;font-weight:700;white-space:nowrap;
+  transition:filter .14s ease,transform .12s ease;
+}
+.dlCodeCopy:hover{filter:brightness(1.08)}
+.dlCodeCopy:active{transform:scale(.97)}
+
+.aftvGuide{
+  margin-top:34px;border-radius:18px;padding:22px 24px;
+  background:linear-gradient(135deg,rgba(234,88,12,.14),rgba(245,158,11,.06) 45%,var(--card));
+  border:1px solid rgba(249,115,22,.48);
+  box-shadow:0 16px 44px rgba(0,0,0,.38);
+}
+.aftvTop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.aftvTitleWrap{display:flex;align-items:center;gap:12px}
+.aftvIcon{
+  width:46px;height:46px;border-radius:13px;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#ea580c,#f97316);color:#fff;
+  box-shadow:0 8px 22px rgba(234,88,12,.38);
+}
+.aftvIcon svg{width:24px;height:24px}
+.aftvTitleWrap h2{font-size:1.22rem;color:#fff;margin-bottom:3px}
+.aftvTitleWrap p{font-size:.86rem;color:#d4d4dc}
+.aftvCodeBox{
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  padding:10px 14px;border-radius:14px;
+  background:rgba(10,10,15,.85);border:1.5px solid rgba(249,115,22,.6);
+}
+.aftvCodeNum{
+  font-size:1.75rem;font-weight:700;letter-spacing:.14em;color:#fff;
+  font-variant-numeric:tabular-nums;padding:0 6px;
+}
+.aftvCopyBtn{
+  cursor:pointer;border:none;border-radius:10px;padding:9px 15px;
+  background:linear-gradient(135deg,#ea580c,#f97316);color:#fff;
+  font-family:inherit;font-size:.86rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:6px;transition:filter .14s ease;
+}
+.aftvCopyBtn:hover{filter:brightness(1.09)}
+.aftvSteps{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));
+  gap:12px;margin-bottom:14px;
+}
+.aftvStep{
+  background:rgba(14,14,20,.78);border:1px solid var(--border);
+  border-radius:13px;padding:14px 15px;display:flex;flex-direction:column;gap:6px;
+}
+.aftvStepNum{
+  width:26px;height:26px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;
+  background:rgba(249,115,22,.2);border:1px solid rgba(249,115,22,.5);
+  color:#fdba74;font-weight:700;font-size:.85rem;
+}
+.aftvStep h3{font-size:.95rem;color:#fff}
+.aftvStep p{font-size:.84rem;color:var(--muted);line-height:1.6}
+.aftvStep code{
+  background:rgba(249,115,22,.16);border:1px solid rgba(249,115,22,.4);
+  color:#fed7aa;padding:1px 6px;border-radius:6px;font-weight:700;font-family:inherit;
+}
+.aftvFoot{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
+  font-size:.82rem;color:#d4d4dc;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);
+}
+.aftvFoot a{color:#fdba74;font-weight:700;text-decoration:none}
+.aftvFoot a:hover{text-decoration:underline}
 
 .metaLine{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:6px}
 .coverCard{
@@ -306,7 +381,14 @@ footer a:hover{text-decoration:underline}
           <span>شاشات Android 4.4 القديمة</span>
           <span id="tvLegacySize" class="btnMeta" dir="ltr">(0.4 MB)</span>
         </a>
-        <div class="dlHint">النسخة الحديثة تشغّل القنوات الست معاً بخفة (240p للمصغّرات)، ونسخة 4.4 أصلية فائقة الخفة للشاشات القديمة</div>
+        <div class="dlCodeStrip">
+          <div class="dlCodeMeta">
+            <small>كود تطبيق Downloader للشاشات</small>
+            <strong dir="ltr">3219954</strong>
+          </div>
+          <button type="button" class="dlCodeCopy" data-copy-code="3219954">نسخ الكود</button>
+        </div>
+        <div class="dlHint">النسخة الحديثة تشغّل القنوات الست معاً بخفة (240p للمصغّرات)، أو أدخل الكود 3219954 داخل Downloader (<a href="#downloader-guide" style="color:#fdba74;text-decoration:none;font-weight:700">الطريقة بالأسفل</a>)</div>
       </div>
 
       <!-- LG Smart TV (webOS) -->
@@ -373,6 +455,56 @@ footer a:hover{text-decoration:underline}
     </div>
     <div class="coverCard">
       <img src="cover-v25.jpg" alt="رصد العراق — غرفة الأخبار المباشرة (العراق وإيران)" width="1200" height="630">
+    </div>
+  </section>
+
+  <section id="downloader-guide" class="aftvGuide" aria-labelledby="aftvGuideTitle">
+    <div class="aftvTop">
+      <div class="aftvTitleWrap">
+        <div class="aftvIcon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </div>
+        <div>
+          <h2 id="aftvGuideTitle">طريقة التثبيت السريع على الشاشات عبر كود Downloader (AFTVnews)</h2>
+          <p>أسهل طريقة لتثبيت «رصد العراق TV» مباشرة على شاشات Android TV و Google TV و Fire TV بالريموت دون فلاشة أو متصفح</p>
+        </div>
+      </div>
+      <div class="aftvCodeBox">
+        <span class="aftvCodeNum" dir="ltr">3219954</span>
+        <button type="button" class="aftvCopyBtn" data-copy-code="3219954">نسخ الكود</button>
+      </div>
+    </div>
+
+    <div class="aftvSteps">
+      <div class="aftvStep">
+        <span class="aftvStepNum">1</span>
+        <h3>ثبّت تطبيق Downloader</h3>
+        <p>افتح متجر التطبيقات في الشاشة (Google Play أو Amazon Appstore) وابحث عن تطبيق <strong>Downloader by AFTVnews</strong> (أيقونته برتقالية) وقم بتثبيته.</p>
+      </div>
+      <div class="aftvStep">
+        <span class="aftvStepNum">2</span>
+        <h3>اسمح بالتثبيت من مصادر غير معروفة</h3>
+        <p>من إعدادات الشاشة: <strong>الإعدادات ← التطبيقات ← الأمان والقيود (أو تثبيت تطبيقات غير معروفة)</strong> ثم فعّل السماح لتطبيق <strong>Downloader</strong>.</p>
+      </div>
+      <div class="aftvStep">
+        <span class="aftvStepNum">3</span>
+        <h3>أدخل الكود 3219954</h3>
+        <p>افتح تطبيق <strong>Downloader</strong>، واكتب الرقم <code dir="ltr">3219954</code> في خانة البحث/الرابط بالصفحة الرئيسية ثم اضغط زر <strong>Go</strong> بالريموت.</p>
+      </div>
+      <div class="aftvStep">
+        <span class="aftvStepNum">4</span>
+        <h3>التحميل والتثبيت التلقائي</h3>
+        <p>سيبدأ تحميل ملف <strong>رصد العراق TV</strong> مباشرة خلال ثوانٍ — اضغط <strong>تثبيت (Install)</strong> ثم <strong>فتح (Open)</strong> لتشغيل القنوات الست والأخبار فوراً.</p>
+      </div>
+    </div>
+
+    <div class="aftvFoot">
+      <span>هذا الكود <strong>دائم</strong> ويُحمّل دائماً أحدث إصدار رسمي من «رصد العراق TV» تلقائياً.</span>
+      <span>الرابط المختصر المباشر: <a href="https://aftv.news/3219954" target="_blank" rel="noopener" dir="ltr">aftv.news/3219954</a></span>
     </div>
   </section>
 
@@ -484,6 +616,34 @@ footer a:hover{text-decoration:underline}
     }
   } catch {}
 })();
+
+document.querySelectorAll('[data-copy-code]').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const code = btn.getAttribute('data-copy-code') || '3219954';
+    const orig = btn.textContent;
+    let ok = false;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(code);
+        ok = true;
+      }
+    } catch {}
+    if (!ok) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = code;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        ok = document.execCommand('copy');
+        ta.remove();
+      } catch {}
+    }
+    btn.textContent = ok ? '✓ تم النسخ' : code;
+    setTimeout(() => { btn.textContent = orig; }, 1800);
+  });
+});
 </script>
 </body>
 </html>
