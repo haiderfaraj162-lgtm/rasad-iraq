@@ -21,33 +21,5 @@
     "appId": "",
     "enabled": false
   },
-  "ads": [
-    {
-      "id": "news-ad-0102101841",
-      "active": true,
-      "slots": ["newsPost", "railBanner"],
-      "platforms": ["all"],
-      "weight": 3,
-      "badge": "إعلان",
-      "sourceName": "",
-      "title": "نعتذر منكم عن التحديثات ولكن لضمان عمل البرنامج على كل المنصات",
-      "body": "",
-      "cta": "",
-      "url": "",
-      "image": "",
-      "accent": "amber",
-      "isHouse": false,
-      "startAt": "2027-01-02T10:18:41Z",
-      "expiresAt": "2027-01-09T10:18:41Z",
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-09",
-      "durationDays": 7,
-      "durationHours": 0,
-      "timesPerDay": 3,
-      "stayMinutes": 0,
-      "staySeconds": 30,
-      "impressionUrl": "",
-      "clickUrl": ""
-    }
-  ]
+  "ads": []
 }
