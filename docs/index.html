@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>رصد العراق — غرفة الأخبار المباشرة (ويندوز · ماك · أندرويد · Android TV)</title>
-<meta name="description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة (19 محافظة)، خريطة إيران التفصيلية (31 مدينة)، وتغطية أخبار الحرب من 14 مصدراً — حمّل الإصدار v2.6.0 مجاناً لويندوز وماك وأندرويد و Android TV.">
+<title>رصد العراق — غرفة الأخبار المباشرة (ويندوز · ماك · أندرويد · آيفون · Android TV · LG TV)</title>
+<meta name="description" content="متابعة 6 قنوات إخبارية مباشرة، أخبار العراق العاجلة (19 محافظة)، خريطة إيران التفصيلية (31 مدينة)، وتغطية أخبار الحرب من 14 مصدراً — حمّل الإصدار v2.7.0 مجاناً لجميع الأجهزة والشاشات.">
 <meta name="theme-color" content="#09090b">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="canonical" href="https://haiderfaraj162-lgtm.github.io/rasad-iraq/">
@@ -14,8 +14,8 @@
 <meta property="og:locale" content="ar_IQ">
 <meta property="og:site_name" content="رصد العراق">
 <meta property="og:url" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/">
-<meta property="og:title" content="رصد العراق v2.6.0 — لويندوز وماك وأندرويد و Android TV">
-<meta property="og:description" content="6 قنوات مباشرة، خريطة العراق (19 محافظة) وخريطة إيران (31 مدينة) بنبض عاجل، وتغطية فورية لأخبار الحرب (إيران · إسرائيل · أمريكا) من 14 مصدراً — متاح الآن على جميع الأجهزة.">
+<meta property="og:title" content="رصد العراق v2.7.0 — ويندوز · ماك · أندرويد · آيفون · Android TV · شاشات LG">
+<meta property="og:description" content="6 قنوات مباشرة مع وضع القنوات فقط أو التلجرام فقط، خريطة العراق (19 محافظة) وإيران (31 مدينة) بنبض عاجل، نسخة Android 4.4 للشاشات القديمة، ونسخة شاشات LG webOS بمثبّت سهل.">
 <meta property="og:image" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover-v25.jpg">
 <meta property="og:image:secure_url" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover-v25.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -25,8 +25,8 @@
 
 <!-- Twitter / X Large Image Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="رصد العراق v2.6.0 — لويندوز وماك وأندرويد و Android TV">
-<meta name="twitter:description" content="6 قنوات مباشرة، خريطة العراق (19 محافظة) وخريطة إيران (31 مدينة) بنبض عاجل، وتغطية فورية لأخبار الحرب من 14 مصدراً — متاح لويندوز وماك وأندرويد وشاشات Android TV.">
+<meta name="twitter:title" content="رصد العراق v2.7.0 — لجميع الأجهزة والشاشات الذكية">
+<meta name="twitter:description" content="6 قنوات مباشرة، خريطتا العراق وإيران بنبض عاجل، اختيار القنوات أو التلجرام أو الكل، ونسخ خاصة لويندوز وماك وأندرويد وآيفون و Android TV (بما فيها 4.4) وشاشات LG.">
 <meta name="twitter:image" content="https://haiderfaraj162-lgtm.github.io/rasad-iraq/cover-v25.jpg">
 <meta name="twitter:image:alt" content="رصد العراق — غرفة الأخبار المباشرة">
 
@@ -50,7 +50,7 @@ body{
     var(--bg);
   color:var(--fg);min-height:100vh;line-height:1.72;
 }
-.wrap{max-width:1060px;margin:0 auto;padding:26px 20px 64px}
+.wrap{max-width:1120px;margin:0 auto;padding:26px 20px 64px}
 header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--border)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg)}
 .brand img{width:44px;height:44px;border-radius:12px;box-shadow:0 8px 22px rgba(109,40,217,.38)}
@@ -79,21 +79,21 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .disclaimerBody p{font-size:.94rem;color:#f4f4f6;line-height:1.78}
 .disclaimerBody strong{color:#fef3c7}
 
-.hero{padding:36px 0 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
-.hero h1{font-size:clamp(2rem,4.8vw,3.1rem);line-height:1.22;font-weight:700}
-.hero p{max-width:760px;font-size:clamp(1rem,1.9vw,1.14rem);color:#d4d4dc}
+.hero{padding:34px 0 22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:15px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.05rem);line-height:1.22;font-weight:700}
+.hero p{max-width:800px;font-size:clamp(1rem,1.85vw,1.12rem);color:#d4d4dc}
 .pillsRow{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:2px}
 .scopePill{
   display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:999px;
-  background:var(--card2);border:1px solid var(--border);color:#e4e4ec;font-size:.86rem;font-weight:600;
+  background:var(--card2);border:1px solid var(--border);color:#e4e4ec;font-size:.85rem;font-weight:600;
 }
 .scopePill i{width:7px;height:7px;border-radius:50%;background:var(--purple);display:inline-block}
 .scopePill.hot{background:rgba(220,38,38,.12);border-color:rgba(239,68,68,.38);color:#fecaca}
 .scopePill.hot i{background:var(--red)}
 
-/* 4-Platform Download Grid */
+/* 6-Card Multi-Platform Download Grid */
 .dlGrid{
-  width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
   gap:13px;margin-top:10px;text-align:right;
 }
 .dlCard{
@@ -106,18 +106,20 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .dlCard.mac{border-color:rgba(96,165,250,.38);background:linear-gradient(180deg,rgba(59,130,246,.09),var(--card))}
 .dlCard.and{border-color:rgba(16,185,129,.40);background:linear-gradient(180deg,rgba(16,185,129,.09),var(--card))}
 .dlCard.tv{border-color:rgba(245,158,11,.45);background:linear-gradient(180deg,rgba(245,158,11,.10),var(--card))}
+.dlCard.lg{border-color:rgba(236,72,153,.45);background:linear-gradient(180deg,rgba(219,39,119,.10),var(--card))}
+.dlCard.ios{border-color:rgba(148,163,184,.42);background:linear-gradient(180deg,rgba(148,163,184,.10),var(--card))}
 .dlHead{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .dlTitle{font-size:1.05rem;font-weight:700;color:#fff;display:flex;align-items:center;gap:8px}
 .dlTitle svg{width:20px;height:20px;flex:none}
-.dlSub{font-size:.8rem;color:var(--muted)}
 .dlTag{
   font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:999px;
   background:rgba(255,255,255,.07);border:1px solid var(--border);color:#e4e4ec;white-space:nowrap;
 }
 .dlTag.new{background:rgba(245,158,11,.18);border-color:rgba(245,158,11,.48);color:#fde68a}
+.dlTag.pink{background:rgba(236,72,153,.18);border-color:rgba(236,72,153,.48);color:#fbcfe8}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;
-  padding:11px 14px;border-radius:11px;font-family:inherit;font-size:.94rem;font-weight:700;
+  padding:10px 14px;border-radius:11px;font-family:inherit;font-size:.92rem;font-weight:700;
   text-decoration:none;transition:transform .14s ease,filter .14s ease,background-color .14s ease;
 }
 .btn:hover{filter:brightness(1.08)}
@@ -125,13 +127,15 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .btnMac{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border:1px solid rgba(147,197,253,.35)}
 .btnAnd{background:linear-gradient(135deg,#059669,#10b981);color:#fff;border:1px solid rgba(110,231,183,.35)}
 .btnTv{background:linear-gradient(135deg,#d97706,#f59e0b);color:#09090b;border:1px solid rgba(253,230,138,.45)}
+.btnLg{background:linear-gradient(135deg,#be185d,#db2777);color:#fff;border:1px solid rgba(249,168,212,.38)}
+.btnIos{background:linear-gradient(135deg,#334155,#475569);color:#fff;border:1px solid rgba(203,213,225,.35)}
 .btnSub{
   background:var(--card2);color:#e4e4ec;border:1px solid var(--border);
-  padding:8px 12px;font-size:.84rem;font-weight:600;
+  padding:8px 12px;font-size:.83rem;font-weight:600;
 }
 .btnSub:hover{background:#22222d;border-color:#3f3f4e}
-.btnMeta{font-size:.78rem;opacity:.88;font-weight:400}
-.dlHint{font-size:.78rem;color:var(--muted);line-height:1.55;margin-top:auto}
+.btnMeta{font-size:.77rem;opacity:.88;font-weight:400}
+.dlHint{font-size:.77rem;color:var(--muted);line-height:1.55;margin-top:auto}
 
 .metaLine{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:6px}
 .coverCard{
@@ -173,6 +177,7 @@ footer a{color:#c4b5fd;text-decoration:none}
 footer a:hover{text-decoration:underline}
 @media(max-width:640px){
   .disclaimerCard{flex-direction:column;gap:10px;padding:15px 16px}
+  .dlGrid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -183,7 +188,7 @@ footer a:hover{text-decoration:underline}
       <img src="logo.png" alt="شعار رصد العراق">
       <strong>رصد العراق</strong>
     </a>
-    <span class="verBadge"><span class="verDot"></span><span id="verText">الإصدار v2.6.0</span></span>
+    <span class="verBadge"><span class="verDot"></span><span id="verText">الإصدار v2.7.0</span></span>
   </header>
 
   <section class="disclaimerCard" role="note" aria-label="إخلاء مسؤولية مهم">
@@ -206,12 +211,12 @@ footer a:hover{text-decoration:underline}
 
   <section class="hero">
     <h1>غرفة الأخبار المباشرة — العراق والإقليم لحظة بلحظة</h1>
-    <p>تابع 6 قنوات إخبارية ببث مباشر متزامن، وموجزاً عاجلاً من 14 مصدراً يغطي <strong>العراق (19 محافظة)</strong> و<strong>إيران (31 محافظة ومدينة)</strong> وتطورات الحرب بين <strong>إيران وإسرائيل وأمريكا</strong> — متوفّر الآن على <strong>ويندوز، ماك، أندرويد، وشاشات Android TV</strong>.</p>
+    <p>تابع 6 قنوات إخبارية ببث مباشر متزامن، وموجزاً عاجلاً من 14 مصدراً يغطي <strong>العراق (19 محافظة)</strong> و<strong>إيران (31 مدينة)</strong> وتطورات الحرب — مع خيار <strong>القنوات فقط · التلجرام فقط · الكل</strong> على جميع الأجهزة والشاشات الذكية.</p>
     <div class="pillsRow">
-      <span class="scopePill"><i></i>العراق · 19 محافظة</span>
-      <span class="scopePill hot"><i></i>إيران · 31 محافظة ومدينة</span>
-      <span class="scopePill hot"><i></i>أخبار الحرب: إيران · إسرائيل · أمريكا</span>
-      <span class="scopePill"><i></i>14 مصدراً عاجلاً + 6 قنوات مباشرة</span>
+      <span class="scopePill"><i></i>الكل · القنوات فقط · التلجرام فقط</span>
+      <span class="scopePill hot"><i></i>العراق (19) · إيران (31) بنبض عاجل</span>
+      <span class="scopePill hot"><i></i>حجب تلقائي لإعلانات قنوات التلجرام</span>
+      <span class="scopePill"><i></i>7 منصات: ويندوز · ماك · أندرويد · آيفون · Android TV · LG TV</span>
     </div>
 
     <div class="dlGrid">
@@ -224,15 +229,15 @@ footer a:hover{text-decoration:underline}
           </div>
           <span class="dlTag" dir="ltr">Win 10/11</span>
         </div>
-        <a id="setupBtn" class="btn btnWin" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.6.0/Rasad-Iraq-Setup-2.6.0.exe">
+        <a id="setupBtn" class="btn btnWin" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-Setup-2.7.0.exe">
           <span>تنصيب رسمي (EXE)</span>
           <span id="setupSize" class="btnMeta" dir="ltr">(98.8 MB)</span>
         </a>
-        <a id="portableBtn" class="btn btnSub" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.6.0/Rasad-Iraq-Portable-2.6.0.zip">
+        <a id="portableBtn" class="btn btnSub" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-Portable-2.7.0.zip">
           <span>النسخة المحمولة (ZIP)</span>
-          <span id="portableSize" class="btnMeta" dir="ltr">(128.9 MB)</span>
+          <span id="portableSize" class="btnMeta" dir="ltr">(129.0 MB)</span>
         </a>
-        <div class="dlHint">6 قنوات حية · PiP · شاشات متعددة · تحديث تلقائي</div>
+        <div class="dlHint">6 قنوات حية · القنوات فقط / التلجرام فقط · PiP · شاشات متعددة · تحديث تلقائي</div>
       </div>
 
       <!-- macOS -->
@@ -242,17 +247,57 @@ footer a:hover{text-decoration:underline}
             <svg viewBox="0 0 24 24" fill="currentColor" style="color:#93c5fd"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
             <span>ماك (macOS)</span>
           </div>
-          <span class="dlTag new">جديد</span>
+          <span class="dlTag" dir="ltr">Apple / Intel</span>
         </div>
-        <a id="macArmBtn" class="btn btnMac" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.6.0/Rasad-Iraq-Mac-AppleSilicon-2.6.0.zip">
+        <a id="macArmBtn" class="btn btnMac" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-Mac-AppleSilicon-2.7.0.zip">
           <span>Apple Silicon (M1–M4)</span>
           <span id="macArmSize" class="btnMeta" dir="ltr">(116.3 MB)</span>
         </a>
-        <a id="macIntelBtn" class="btn btnSub" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.6.0/Rasad-Iraq-Mac-Intel-2.6.0.zip">
+        <a id="macIntelBtn" class="btn btnSub" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-Mac-Intel-2.7.0.zip">
           <span>أجهزة ماك (Intel)</span>
           <span id="macIntelSize" class="btnMeta" dir="ltr">(120.2 MB)</span>
         </a>
-        <div class="dlHint">فك الضغط واضغط يميناً على Install Rasad Iraq.command ← فتح</div>
+        <div class="dlHint">فك الضغط واسحب «رصد العراق» إلى مجلد Applications (أو انقر يميناً ← فتح)</div>
+      </div>
+
+      <!-- Android TV (Modern + Android 4.4 Legacy) -->
+      <div class="dlCard tv">
+        <div class="dlHead">
+          <div class="dlTitle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#fbbf24"><rect width="20" height="15" x="2" y="7" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
+            <span>شاشات Android TV</span>
+          </div>
+          <span class="dlTag new">مُحسَّن + 4.4</span>
+        </div>
+        <a id="tvBtn" class="btn btnTv" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-TV-2.7.0.apk">
+          <span>Android TV الحديثة (7+)</span>
+          <span id="tvSize" class="btnMeta" dir="ltr">(3.4 MB)</span>
+        </a>
+        <a id="tvLegacyBtn" class="btn btnSub" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-TV-Android4.4-2.7.0.apk">
+          <span>شاشات Android 4.4 القديمة</span>
+          <span id="tvLegacySize" class="btnMeta" dir="ltr">(0.4 MB)</span>
+        </a>
+        <div class="dlHint">النسخة الحديثة تشغّل القنوات الست معاً بخفة (240p للمصغّرات)، ونسخة 4.4 أصلية فائقة الخفة للشاشات القديمة</div>
+      </div>
+
+      <!-- LG Smart TV (webOS) -->
+      <div class="dlCard lg">
+        <div class="dlHead">
+          <div class="dlTitle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#f472b6"><rect width="20" height="14" x="2" y="4" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="18" x2="12" y2="21"/></svg>
+            <span>شاشات LG (webOS)</span>
+          </div>
+          <span class="dlTag pink">جديد · مثبّت سهل</span>
+        </div>
+        <a id="lgInstallerBtn" class="btn btnLg" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-LG-TV-Installer-2.7.0.exe">
+          <span>مثبّت LG السهل بضغطة زر (EXE)</span>
+          <span id="lgInstallerSize" class="btnMeta" dir="ltr">(1.4 MB)</span>
+        </a>
+        <a id="lgIpkBtn" class="btn btnSub" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-LG-webOS-2.7.0.ipk">
+          <span>حزمة webOS المباشرة (.ipk)</span>
+          <span id="lgIpkSize" class="btnMeta" dir="ltr">(1.3 MB)</span>
+        </a>
+        <div class="dlHint">فعّل Developer Mode + Key Server بشاشة LG، افتح المثبّت السهل واكتب IP الشاشة والرمز فقط</div>
       </div>
 
       <!-- Android Mobile -->
@@ -260,38 +305,38 @@ footer a:hover{text-decoration:underline}
         <div class="dlHead">
           <div class="dlTitle">
             <svg viewBox="0 0 24 24" fill="currentColor" style="color:#34d399"><path d="M17.6 9.48 19.44 6.3a.63.63 0 0 0-.23-.86.63.63 0 0 0-.86.23l-1.87 3.23a11.43 11.43 0 0 0-8.96 0L5.65 5.67a.63.63 0 0 0-.86-.23.63.63 0 0 0-.23.86l1.84 3.18A10.7 10.7 0 0 0 1 18h22a10.7 10.7 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
-            <span>أندرويد (هاتف)</span>
+            <span>أندرويد (هواتف)</span>
           </div>
           <span class="dlTag" dir="ltr">Android 7+</span>
         </div>
-        <a id="androidBtn" class="btn btnAnd" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.6.0/Rasad-Iraq-Android-2.6.0.apk">
+        <a id="androidBtn" class="btn btnAnd" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-Android-2.7.0.apk">
           <span>تحميل APK للهواتف</span>
           <span id="androidSize" class="btnMeta" dir="ltr">(3.2 MB)</span>
         </a>
-        <div class="dlHint">تطبيق خفيف ومشفّر بالكامل مع PiP ومشاركة البطاقات وتحديث تلقائي</div>
+        <div class="dlHint">تطبيق خفيف ومشفّر مع وضع القنوات فقط أو التلجرام فقط، PiP ومشاركة البطاقات وتحديث تلقائي</div>
       </div>
 
-      <!-- Android TV -->
-      <div class="dlCard tv">
+      <!-- iOS iPhone / iPad -->
+      <div class="dlCard ios">
         <div class="dlHead">
           <div class="dlTitle">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#fbbf24"><rect width="20" height="15" x="2" y="7" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
-            <span>شاشات Android TV</span>
+            <svg viewBox="0 0 24 24" fill="currentColor" style="color:#cbd5e1"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
+            <span>آيفون وآيباد (iOS)</span>
           </div>
-          <span class="dlTag new">جديد</span>
+          <span class="dlTag new">جديد · IPA</span>
         </div>
-        <a id="tvBtn" class="btn btnTv" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.6.0/Rasad-Iraq-TV-2.6.0.apk">
-          <span>تحميل APK للتلفاز</span>
-          <span id="tvSize" class="btnMeta" dir="ltr">(3.5 MB)</span>
+        <a id="iosBtn" class="btn btnIos" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/download/v2.7.0/Rasad-Iraq-iOS-2.7.0.ipa">
+          <span>تحميل ملف IPA للآيفون</span>
+          <span id="iosSize" class="btnMeta" dir="ltr">(3.9 MB)</span>
         </a>
-        <div class="dlHint">تخطيط شبيه بويندوز + تحكم كامل بالريموت + وضع توفير الأداء للشاشات</div>
+        <div class="dlHint">تطبيق ARM64 أصلي بـ HLS و PiP و AirPlay — للتثبيت عبر Sideloadly أو AltStore أو TrollStore</div>
       </div>
     </div>
 
     <div class="metaLine">
-      <span>Windows · macOS · Android · Android TV</span>
+      <span>Windows · macOS · Android · iOS · Android TV · Android 4.4 TV · LG webOS</span>
       <span>•</span>
-      <span>مجاني ومشفّر مع تحديث تلقائي</span>
+      <span>مجاني ومشفّر بالكامل</span>
       <span>•</span>
       <a id="ghReleaseLink" href="https://github.com/haiderfaraj162-lgtm/rasad-iraq/releases/latest" style="color:#c4b5fd;text-decoration:none">صفحة الإصدار على GitHub</a>
     </div>
@@ -300,37 +345,38 @@ footer a:hover{text-decoration:underline}
     </div>
   </section>
 
-  <h2 class="sectionTitle">ما الجديد في التحديث الأخير <span class="newBadge" id="newVerBadge">v2.6.0 · جديد</span></h2>
+  <h2 class="sectionTitle">ما الجديد في التحديث الأخير <span class="newBadge" id="newVerBadge">v2.7.0 · أحدث إصدار</span></h2>
   <div class="notesBox">
     <ul id="notesList" class="notesList">
-      <li>إطلاق نسخة شاشات Android TV المخصّصة بتصميم قريب من ويندوز وتحكم كامل بريموت التلفاز (مع وضع توفير الأداء للشاشات الضعيفة).</li>
-      <li>إطلاق نسخة macOS الأصلية لمعالجات Apple Silicon (M1–M4) و Intel مع أيقونة Retina وقوائم الماك والتحديث التلقائي.</li>
-      <li>تشفير وحماية شاملة لجميع المنصات (ويندوز · ماك · أندرويد · Android TV) ضد الهندسة العكسية.</li>
-      <li>ربط أزرار الخريطة (الكل · العراق · إيران) بفلترة الأخبار مباشرة، وتبسيط الواجهة، مع محرك إعلانات مصوّرة فوري (~5 ثوانٍ).</li>
+      <li>إضافة وضع العرض الثلاثي في جميع النسخ: «الكل» أو «القنوات فقط» (يُطفئ التلجرام تماماً) أو «التلجرام فقط» (يُطفئ بث القنوات تماماً لتوفير الجهاز والإنترنت).</li>
+      <li>تحسين جذري لأداء شاشات Android TV مع إبقاء القنوات الست تعمل معاً بسلاسة (تشغيل متدرّج ذكي + جودة 240p اقتصادية للمصغّرات + حذف المؤثرات الثقيلة + تقليص الخريطة 68%).</li>
+      <li>إطلاق نسخة أصلية مخصّصة لشاشات Android 4.4 القديمة (بحجم 437 KB فقط وتعمل بدون متصفح WebView ومع دعم TLS 1.2 وبث HLS مباشر وخريطة رادار).</li>
+      <li>إطلاق نسخة شاشات LG الذكية (webOS .ipk) مع مثبّت ويندوز سهل بضغطة زر واحدة بدون الحاجة لأي برامج خارجية.</li>
+      <li>إطلاق نسخة الآيفون والآيباد (iOS .ipa) الأصلية، وتفعيل فلتر ذكي لإخفاء إعلانات قنوات التلجرام الترويجية تلقائياً في جميع النسخ.</li>
     </ul>
   </div>
 
   <h2 class="sectionTitle">أبرز مزايا التطبيق</h2>
   <div class="grid">
     <div class="feat highlight">
-      <h3>خريطتان تفاعليتان: العراق وإيران</h3>
-      <p>تبديل فوري بين خريطة العراق (19 محافظة) وخريطة إيران (31 محافظة ومدينة) مع ربط مباشر بتصفية الأخبار؛ تضيء كل مدينة باللون القرمزي وتنبض منها 4 حلقات رادار خلال آخر 10 دقائق من أي خبر عاجل.</p>
+      <h3>الكل · القنوات فقط · التلجرام فقط</h3>
+      <p>بضغطة زر واحدة اختر متابعة القنوات فقط مع إطفاء التلجرام، أو التلجرام والأخبار والخريطة فقط مع إطفاء البث التلفزيوني، أو عرض الجميع معاً.</p>
     </div>
     <div class="feat highlight">
-      <h3>تغطية أخبار الحرب فقط (إيران · إسرائيل · أمريكا)</h3>
-      <p>فلتر ذكي يلتقط أخبار الحرب والغارات والصواريخ والانفجارات والتأهب العسكري بين إيران وإسرائيل وأمريكا مع وسم وفلاتر سريعة لكل دولة ومدينة.</p>
+      <h3>خريطتان تفاعليتان: العراق وإيران</h3>
+      <p>تبديل فوري بين خريطة العراق (19 محافظة) وخريطة إيران (31 محافظة ومدينة) مع ربط مباشر بتصفية الأخبار ونبض رادار قرمزي لأي خبر عاجل خلال آخر 10 دقائق.</p>
     </div>
     <div class="feat">
-      <h3>14 مصدراً إخبارياً عراقياً وإقليمياً</h3>
-      <p>الحدث، العربية، سكاي نيوز عربية، الجزيرة، شفق نيوز (مع زر قراءة المزيد)، الشرقية TV (نصوص صور فيسبوك فقط)، واع، صابرين نيوز، شبكة 964، والمزيد.</p>
+      <h3>14 مصدراً مع فلتر إعلانات التلجرام</h3>
+      <p>الحدث، العربية، سكاي نيوز عربية، الجزيرة، شفق نيوز، الشرقية TV، واع، صابرين نيوز، شبكة 964، مع إخفاء تلقائي لإعلانات واتساب والقنوات الاحتياطية.</p>
+    </div>
+    <div class="feat">
+      <h3>دعم كامل لجميع الشاشات الذكية</h3>
+      <p>نسخة Android TV الحديثة (6 قنوات معاً بخفة)، ونسخة Android 4.4 الأصلية للشاشات القديمة، ونسخة LG webOS مع مثبّت سهل ودعم Magic Remote والأزرار الملوّنة.</p>
     </div>
     <div class="feat">
       <h3>6 قنوات بث حي + PiP وشاشات متعددة</h3>
       <p>مشاهدة متزامنة للقنوات الست مع السحب والإفلات، نافذة عائمة دائماً في المقدمة (PiP)، وفصل الموجز والخريطة على شاشة ثانية مستقلة على ويندوز وماك.</p>
-    </div>
-    <div class="feat">
-      <h3>نسخة شاشات Android TV بالريموت</h3>
-      <p>تخطيط 16:9 مخصّص للتلفاز مع تنقّل سريع بأسهم الريموت، وتكبير أي قناة بملء الشاشة، وتبديل القنوات بأزرار CH± أو الأرقام 1–6.</p>
     </div>
     <div class="feat">
       <h3>مظهر مخصّص وتحديث تلقائي آمن</h3>
@@ -340,7 +386,7 @@ footer a:hover{text-decoration:underline}
 
   <div class="legalFooterBox" style="border-color:rgba(245,158,11,.36);background:linear-gradient(135deg,rgba(245,158,11,.08),var(--card));margin-bottom:14px">
     <strong>أعلن في «رصد العراق» (باقات الرعاية المباشرة):</strong>
-    تتوفر مساحات إعلانية احترافية تصل مباشرة لمستخدمي ويندوز وماك وأندرويد و Android TV لحظة بلحظة.
+    تتوفر مساحات إعلانية احترافية تصل مباشرة لمستخدمي ويندوز وماك وأندرويد وآيفون وشاشات التلفاز لحظة بلحظة.
     للحجز والاستفسار: <a href="mailto:haiderfaraj162@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%B1%D8%B5%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82" style="color:#fde68a;font-weight:700" dir="ltr">haiderfaraj162@gmail.com</a>
   </div>
 
@@ -375,14 +421,20 @@ footer a:hover{text-decoration:underline}
       const b = document.getElementById(btnId);
       const s = document.getElementById(sizeId);
       if (b) b.href = asset.browser_download_url;
-      if (s) s.textContent = '(' + (asset.size / 1048576).toFixed(1) + ' MB)';
+      if (s) s.textContent = asset.size < 1048576
+        ? '(' + Math.round(asset.size / 1024) + ' KB)'
+        : '(' + (asset.size / 1048576).toFixed(1) + ' MB)';
     };
-    bind(assets.find(a => /Setup.*\.exe$/i.test(a.name)), 'setupBtn', 'setupSize');
-    bind(assets.find(a => /Portable.*\.zip$/i.test(a.name)), 'portableBtn', 'portableSize');
-    bind(assets.find(a => /Mac-AppleSilicon.*\.zip$/i.test(a.name)), 'macArmBtn', 'macArmSize');
-    bind(assets.find(a => /Mac-Intel.*\.zip$/i.test(a.name)), 'macIntelBtn', 'macIntelSize');
-    bind(assets.find(a => /Android.*\.apk$/i.test(a.name)), 'androidBtn', 'androidSize');
-    bind(assets.find(a => /TV.*\.apk$/i.test(a.name)), 'tvBtn', 'tvSize');
+    bind(assets.find(a => /^Rasad-Iraq-Setup-.*\.exe$/i.test(a.name)), 'setupBtn', 'setupSize');
+    bind(assets.find(a => /^Rasad-Iraq-Portable-.*\.zip$/i.test(a.name)), 'portableBtn', 'portableSize');
+    bind(assets.find(a => /^Rasad-Iraq-Mac-AppleSilicon-.*\.zip$/i.test(a.name)), 'macArmBtn', 'macArmSize');
+    bind(assets.find(a => /^Rasad-Iraq-Mac-Intel-.*\.zip$/i.test(a.name)), 'macIntelBtn', 'macIntelSize');
+    bind(assets.find(a => /^Rasad-Iraq-Android-.*\.apk$/i.test(a.name)), 'androidBtn', 'androidSize');
+    bind(assets.find(a => /^Rasad-Iraq-TV-\d.*\.apk$/i.test(a.name)), 'tvBtn', 'tvSize');
+    bind(assets.find(a => /^Rasad-Iraq-TV-Android4\.4-.*\.apk$/i.test(a.name)), 'tvLegacyBtn', 'tvLegacySize');
+    bind(assets.find(a => /^Rasad-LG-TV-Installer-.*\.exe$/i.test(a.name)), 'lgInstallerBtn', 'lgInstallerSize');
+    bind(assets.find(a => /^Rasad-Iraq-LG-webOS-.*\.ipk$/i.test(a.name)), 'lgIpkBtn', 'lgIpkSize');
+    bind(assets.find(a => /^Rasad-Iraq-iOS-.*\.ipa$/i.test(a.name)), 'iosBtn', 'iosSize');
 
     const manifestAsset = assets.find(a => a.name === 'update.json');
     if (manifestAsset) {
